@@ -1,40 +1,37 @@
 # Emre Çalışkan
 
-**Full-stack developer building web products, AI applications, and developer tools.**  
-Istanbul, Türkiye
+**AI Systems Engineer · Production AI, real-time voice & ML infrastructure**
 
-I work across interfaces, APIs, and infrastructure with TypeScript, Python, React, Next.js, and Django.
+I build and operate AI systems end to end — from model evaluation and inference to real-time interfaces, backend services and deployment. My focus is making AI systems measurable, reliable and practical on the hardware they actually run on.
 
-## Selected work
+[LinkedIn](https://www.linkedin.com/in/osman-emre-caliskan/) · [Hugging Face](https://huggingface.co/emreclskn) · [Kaggle](https://www.kaggle.com/emreclskn)
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **PortPilot** | A terminal UI and CLI for inspecting listening ports and managing the processes behind them. | [Source & quick start](https://github.com/cyber-emreclskn/portpilot) |
-| **ZekAI** | A collaborative mind-mapping product for organizing ideas together in real time. | [Try it](https://zekai.co/) |
-| **Turkish Speech Bench** | Reproducible CPU benchmarks for Turkish speech recognition, with accuracy and hardware metadata. | [Code](https://github.com/cyber-emreclskn/turkish-speech-bench) · [Leaderboard](https://huggingface.co/spaces/emreclskn/turkish-speech-bench) |
-| **Turkish ASR Error Explorer** | An interactive guide to Turkish transcript normalization, word errors, and alignment. | [Try the demo](https://huggingface.co/spaces/emreclskn/turkish-asr-error-explorer) |
-| **Turkish ASR notebook** | A reproducible tutorial on casing, normalization policy, and corpus WER. | [Read on Kaggle](https://www.kaggle.com/code/emreclskn/turkish-asr-normalization-and-error-analysis) |
+## Selected open-source work
 
-## What I build
+| Project | Engineering focus | Evidence |
+| :--- | :--- | :--- |
+| **[Turkish Speech Bench](https://github.com/cyber-emreclskn/turkish-speech-bench)** | Reproducible CPU-first ASR evaluation: Turkish-aware normalization, WER, latency, real-time factor, memory and hardware fingerprints. | [Leaderboard](https://huggingface.co/spaces/emreclskn/turkish-speech-bench) · [Results dataset](https://huggingface.co/datasets/emreclskn/turkish-speech-bench-results) · [PyPI](https://pypi.org/project/turkish-speech-bench/) |
+| **[SFTDiff](https://github.com/cyber-emreclskn/sftdiff)** | Training-pipeline diagnostics: compare tokenized inputs, supervision masks and target labels across fine-tuning runs. Working alpha. | [Implementation](https://github.com/cyber-emreclskn/sftdiff) · [Snapshot format](https://github.com/cyber-emreclskn/sftdiff/blob/main/FORMAT.md) |
+| **[PortPilot](https://github.com/cyber-emreclskn/portpilot)** | Cross-platform terminal tooling for process and port inspection, with a scriptable CLI and interactive TUI. | [PyPI](https://pypi.org/project/portpilot/) · [CI](https://github.com/cyber-emreclskn/portpilot/actions) |
 
-- **Web products:** React and Next.js interfaces backed by Django and FastAPI services.
-- **AI applications:** LLM integrations, agent workflows, and voice interfaces.
-- **Developer tools:** Practical utilities that make everyday development easier.
-- **Infrastructure:** Docker, Kubernetes, and AWS deployments.
+## Production engineering
 
-## Technologies
+My work at Curiosity Teknoloji spans the software and operational layers of deployed AI products:
 
-| Area | Tools |
-| --- | --- |
-| Frontend | TypeScript, React, Next.js |
-| Backend | Python, Django, FastAPI, Node.js |
-| AI | OpenAI, Hugging Face, LangChain, vLLM |
-| Infrastructure | Docker, Kubernetes, AWS, Nginx |
+- **AI systems:** LLM inference, retrieval-augmented generation, evaluation and model integration.
+- **Real-time voice:** streaming audio, speech recognition, speech synthesis, WebRTC and SIP-based integrations.
+- **Infrastructure:** GPU inference, containerized services, Kubernetes, cloud and on-premises deployments.
+- **Application engineering:** Python services, APIs, persistence, real-time interfaces and full-stack delivery.
 
-## Collaborate
+I care about latency, reproducibility, resource usage, failure modes and operational maintainability — not just getting a prototype to run.
 
-Interested in useful web products, AI applications, and open-source developer tools.
+## Research & experiments
 
-[LinkedIn](https://www.linkedin.com/in/osman-emre-caliskan/) · [GitHub](https://github.com/cyber-emreclskn)
+- [Turkish ASR Error Explorer](https://huggingface.co/spaces/emreclskn/turkish-asr-error-explorer) — interactive transcript normalization, word-error analysis and alignment.
+- [Turkish ASR normalization and error analysis](https://www.kaggle.com/code/emreclskn/turkish-asr-normalization-and-error-analysis) — reproducible notebook on casing, normalization policy and corpus WER.
 
-[Hugging Face](https://huggingface.co/emreclskn) · [Kaggle](https://www.kaggle.com/emreclskn)
+## Product work
+
+- [ZekAI](https://zekai.co/) — collaborative mind-mapping product for organizing ideas in real time.
+
+I am interested in open-source AI infrastructure, speech technology, model diagnostics and developer tooling.
