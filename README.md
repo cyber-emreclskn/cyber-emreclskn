@@ -16,7 +16,17 @@ I build and operate AI systems end to end — from model evaluation and inferenc
 
 ## Production engineering
 
-My work at Curiosity Teknoloji spans the software and operational layers of deployed AI products:
+At [Curiosity Teknoloji](https://curiosity.tech/), I contribute across the full engineering lifecycle — from software development and system integration to deployment, production operations, troubleshooting and ongoing maintenance.
+
+### Selected production projects
+
+| Product | My engineering involvement |
+| :--- | :--- |
+| **SelamAI** | AI application development, service integration, on-premises deployment and production operations. |
+| **PortAssist** | Airport-facing AI and kiosk systems, real-time voice interfaces, backend services, deployment and field operations. |
+| **SezAI** | AI assistant platform development, API and LLM integrations, infrastructure, deployment and ongoing production support. |
+
+Across these products, my engineering work includes:
 
 - **AI systems:** LLM inference, retrieval-augmented generation, evaluation and model integration.
 - **Real-time voice:** streaming audio, speech recognition, speech synthesis, WebRTC and SIP-based integrations.
